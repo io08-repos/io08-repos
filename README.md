@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, my name is Israel Osunbor. Welcome to my GitHub profile.
 
-<!--
-**io08-repos/io08-repos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a C# developer interested in systems architecture and graphics programming.
 
-Here are some ideas to get you started:
+Current projects:
+• Pieper Engine – Custom graphics engine built with OpenTK
+• A* Pathfinding System – Grid-based pathfinding implementation in Unity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interests:
+• Rendering pipelines (OpenGL)
+• Algorithms and their optimisations
+• Designing modular systems
+
+Future goals:
+• Learning Java and/or C++
+• Continue developing my custom 2D graphics engine
+
+I am a native Italian speaker.
