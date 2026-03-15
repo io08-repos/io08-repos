@@ -1,6 +1,6 @@
 ### Hi, my name is Israel Osunbor. Welcome to my GitHub profile.
 
-I am a C# developer interested in systems architecture and graphics programming.
+I am a C# developer interested in modular software architecture and graphics programming.
 
 
 ## Current projects:
